@@ -1,0 +1,5 @@
+/client
+/server
+/client_files/*
+/server_files/*
+!**/.gitkeep
